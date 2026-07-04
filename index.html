@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fofa | Computer Science Student Portfolio</title>
+<meta name="description" content="Personal academic portfolio of Fofa — Computer Science student, developer, and lifelong learner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Sora:wght@600;700&family=Source+Serif+4:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-container">
+    <a href="index.html" class="logo">Fofa<span class="accent">.</span></a>
+    <nav class="main-nav" id="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-container">
+      <div class="hero-text reveal">
+        <p class="eyebrow">welcome</p>
+        <h1>Hi, I'm Fofa <span aria-hidden="true">👋</span></h1>
+        <p class="hero-role"><span id="role-text"></span><span class="cursor">|</span></p>
+        <p class="hero-welcome">Welcome to my little corner of the internet — a space where I document what I'm building, what I'm learning, and where I'm headed next. Have a look around.</p>
+        <div class="hero-cta">
+          <a href="projects.html" class="btn btn-primary">View My Projects</a>
+          <a href="assets/Fofa-CV.pdf" class="btn btn-outline" download>Download CV ↓</a>
+        </div>
+      </div>
+      <div class="hero-media reveal">
+        <div class="window-chrome">
+          <div class="window-chrome-bar">
+            <span class="window-dot coral"></span>
+            <span class="window-dot gold"></span>
+            <span class="window-dot success"></span>
+            <span class="window-chrome-label">portrait.jpg</span>
+          </div>
+          <img src="images/profile.jpg" alt="Portrait of Fofa" width="1000" height="1400">
+        </div>
+        <div class="whoami-chip hero-whoami">
+          <span class="prompt">$</span> whoami<br>
+          <span class="path">&gt;</span> Fofa — B.Sc. Computer Science, Class of 2027
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick facts -->
+  <section class="quick-facts">
+    <div class="container quick-facts-grid">
+      <div>
+        <div class="quick-fact-label">Institution</div>
+        <div class="quick-fact-value">Horizon State University</div>
+      </div>
+      <div>
+        <div class="quick-fact-label">Programme</div>
+        <div class="quick-fact-value">B.Sc. Computer Science</div>
+      </div>
+      <div>
+        <div class="quick-fact-label">Focus Area</div>
+        <div class="quick-fact-value">Frontend Development &amp; UI</div>
+      </div>
+      <div>
+        <div class="quick-fact-label">Status</div>
+        <div class="quick-fact-value">3rd Year · In Progress</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bio -->
+  <section class="section">
+    <div class="container bio-section reveal">
+      <p class="eyebrow">a little about me</p>
+      <h2>Turning ideas into working software</h2>
+      <p>I'm a computer science undergraduate who loves turning ideas into clean, usable software. When I'm not debugging code late at night, you'll find me sketching UI concepts, reading, or trying out a new coffee spot. I'm currently focused on frontend development — and slowly falling in love with backend systems too.</p>
+      <a href="about.html" class="link-arrow">Read my full story →</a>
+    </div>
+  </section>
+
+  <!-- Explore the site -->
+  <section class="section alt-bg">
+    <div class="container reveal">
+      <div class="section-header">
+        <p class="eyebrow">explore</p>
+        <h2>Take a Look Around</h2>
+        <p>Four pages, one story: who I am, what I've built, how I stay organized, and how to reach me.</p>
+      </div>
+      <div class="explore-grid">
+        <a href="about.html" class="explore-card">
+          <span class="eyebrow">about</span>
+          <h3>About Me</h3>
+          <p>Education, career goals, technical skills, and the hobbies that keep me sane.</p>
+          <span class="explore-link">Read more →</span>
+        </a>
+        <a href="projects.html" class="explore-card">
+          <span class="eyebrow">projects</span>
+          <h3>Projects</h3>
+          <p>Three builds that took me from classroom exercises to real, working software.</p>
+          <span class="explore-link">See the work →</span>
+        </a>
+        <a href="planner.html" class="explore-card">
+          <span class="eyebrow">planner</span>
+          <h3>Academic Planner</h3>
+          <p>A live task manager I built in JavaScript to keep my own deadlines straight.</p>
+          <span class="explore-link">Try it out →</span>
+        </a>
+        <a href="contact.html" class="explore-card">
+          <span class="eyebrow">contact</span>
+          <h3>Contact</h3>
+          <p>A message form, plus the fastest ways to reach me directly.</p>
+          <span class="explore-link">Get in touch →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA banner -->
+  <section class="cta-banner reveal">
+    <div class="container">
+      <h2>Got an idea, an opportunity, or just want to say hi?</h2>
+      <a href="contact.html" class="btn btn-accent">Let's Talk</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-container">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">Fofa<span class="accent">.</span></a>
+      <p>Computer Science Student &amp; Aspiring Software Engineer</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="footer-social">
+      <a href="#" aria-label="LinkedIn">in</a>
+      <a href="#" aria-label="GitHub">GH</a>
+      <a href="mailto:fofa@example.com" aria-label="Email">@</a>
+    </div>
+  </div>
+  <p class="footer-copy">&copy; <span id="year"></span> Fofa. All rights reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

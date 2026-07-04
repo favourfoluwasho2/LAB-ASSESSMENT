@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academic Planner | Fofa's Portfolio</title>
+<meta name="description" content="An interactive academic task planner — add, complete, filter, and delete tasks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Sora:wght@600;700&family=Source+Serif+4:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-container">
+    <a href="index.html" class="logo">Fofa<span class="accent">.</span></a>
+    <nav class="main-nav" id="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-banner">
+    <div class="container">
+      <p class="eyebrow">planner --interactive</p>
+      <h1>Academic Planner</h1>
+      <p class="lede" style="margin: 0 auto;">Keep track of assignments, deadlines, and to-dos in one place. Add a task, check it off when it's done, or remove it if plans change.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container reveal" style="max-width: 760px;">
+
+      <form class="task-form" id="task-form">
+        <input type="text" id="task-input" placeholder="What do you need to get done?" aria-label="Task description" autocomplete="off">
+        <input type="date" id="task-date" aria-label="Due date (optional)">
+        <button type="submit" class="btn btn-primary">Add Task</button>
+      </form>
+
+      <div class="planner-toolbar">
+        <div class="filter-tabs">
+          <button data-filter="all" class="active">All</button>
+          <button data-filter="active">Active</button>
+          <button data-filter="completed">Completed</button>
+        </div>
+        <p class="task-summary" id="task-summary"></p>
+      </div>
+
+      <ul class="task-list" id="task-list"></ul>
+      <div class="empty-state" id="empty-state" style="display: none;">$ no tasks match this filter — add one above_</div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-container">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">Fofa<span class="accent">.</span></a>
+      <p>Computer Science Student &amp; Aspiring Software Engineer</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="footer-social">
+      <a href="#" aria-label="LinkedIn">in</a>
+      <a href="#" aria-label="GitHub">GH</a>
+      <a href="mailto:fofa@example.com" aria-label="Email">@</a>
+    </div>
+  </div>
+  <p class="footer-copy">&copy; <span id="year"></span> Fofa. All rights reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/planner.js"></script>
+</body>
+</html>
